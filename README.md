@@ -1,4 +1,4 @@
-# Báo cáo tiến độ nghiên cứu ngày 23/05/2026
+# Báo cáo tiến độ nghiên cứu ngày 27/06/2026
 ## A. Công việc đã làm
 - Thí nghiệm tiến hành đo giá trị với 2 tụ song song bằng 2 phương pháp ADCTouchSensor và RC+Timer
 - Nghiên cứu cảm biến dùng 4 tụ
@@ -228,7 +228,7 @@ Khoảng 116ms cho 100 mẫu đo mỗi tụ
    18.44        8.43        7.70        8.16
    17.06        9.69        7.89        7.11
 ```
-=> => Giá trị ADC ở Tụ 1 sẽ lớn hơn ở các tụ còn lại, Tụ 3 ở xa tụ 1 nhất nên sẽ ít lực tác động hơn nên sẽ bé nhất, tụ 2 và tụ 4 tương đương nhau  
+=> Giá trị ADC ở Tụ 1 sẽ lớn hơn ở các tụ còn lại, Tụ 3 ở xa tụ 1 nhất nên sẽ ít lực tác động hơn nên sẽ bé nhất, tụ 2 và tụ 4 tương đương nhau  
 ##### Khi tác động lực phía tụ 2:
 ```
     7.87       11.38        7.00        1.54
@@ -242,7 +242,7 @@ Khoảng 116ms cho 100 mẫu đo mỗi tụ
     6.12       11.36        7.90       -0.40    
     6.19       12.31        7.35        1.53
 ```
-=> => Giá trị ADC ở Tụ 2 sẽ lớn hơn ở các tụ còn lại, Tụ 4 ở xa tụ 2 nhất nên sẽ ít lực tác động hơn nên sẽ bé nhất, tụ 1 và tụ 3 tương đương nhau
+=> Giá trị ADC ở Tụ 2 sẽ lớn hơn ở các tụ còn lại, Tụ 4 ở xa tụ 2 nhất nên sẽ ít lực tác động hơn nên sẽ bé nhất, tụ 1 và tụ 3 tương đương nhau
 ##### Khi tác động lực phía tụ 3:
 ```
     1.43        6.84       18.50        6.35
